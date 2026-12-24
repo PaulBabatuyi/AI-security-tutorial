@@ -10,7 +10,7 @@ This publication focuses on the security properties of systems that connect lang
 - **AIO3** — planned; publication will follow taxonomy verification and research review.
 - **AIO6** — planned; publication will follow taxonomy verification and research review.
 
-See the [tutorial catalogue](vulnerability-tutorials/) for publication status.
+See the [tutorial catalogue](vulnerability-tutorials/index.md) for publication status.
 
 ## Scope and approach
 
@@ -22,4 +22,4 @@ Tutorials may include technical scenarios, code, diagrams, assessment procedures
 
 Content is published with explicit research and review status. A tutorial marked as a publication candidate should not be mistaken for an independently audited or production-validated standard.
 
-[Browse the tutorials](vulnerability-tutorials/) · [Read the methodology](methodology/) · [View the source repository](https://github.com/PaulBabatuyi/AI-security-tutorial)
+[Browse the tutorials](vulnerability-tutorials/) · [Read the methodology](methodology/index.md) · [View the source repository](https://github.com/PaulBabatuyi/AI-security-tutorial)
