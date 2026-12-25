@@ -49,4 +49,4 @@ The expected site URL is https://paulbabatuyi.github.io/AI-security-tutorial/.
 
 ## Repository boundaries
 
-This repository contains the public-facing technical tutorials and publication documentation. Practical labs, test harnesses, experiments, and research registers are maintained separately in [ai-red-team-labs](https://github.com/PaulBabatuyi/ai-red-team-labs).
+This repository contains the public-facing technical tutorials and publication documentation. Practical labs, extended test harnesses, experiments, and working research records are maintained separately from this publication. The tutorials must remain understandable from their public content and cited sources; private research assets are not required reading or reproduction dependencies.
