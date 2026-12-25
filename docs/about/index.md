@@ -13,7 +13,7 @@ The material is written for people who build, review, and assess systems in whic
 
 ## What does not belong here
 
-This repository is not a lab platform, training course, or collection of runnable exercises. Practical labs, synthetic harnesses, and ongoing research assets are maintained in [ai-red-team-labs](https://github.com/PaulBabatuyi/ai-red-team-labs).
+This repository is not a lab platform or a collection of extended practical exercises. Runnable examples presented as part of a tutorial must be included in the public publication or linked from a publicly accessible source. Extended labs, synthetic harnesses, and ongoing research assets are maintained separately and are not required to understand the published material.
 
 ## Source and corrections
 
