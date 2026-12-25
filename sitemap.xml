@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+      <url>
+        <loc>https://paulbabatuyi.github.io/AI-security-tutorial/</loc>
+      </url>
+      <url>
+        <loc>https://paulbabatuyi.github.io/AI-security-tutorial/about/</loc>
+      </url>
+      <url>
+        <loc>https://paulbabatuyi.github.io/AI-security-tutorial/methodology/</loc>
+      </url>
+      <url>
+        <loc>https://paulbabatuyi.github.io/AI-security-tutorial/vulnerability-tutorials/</loc>
+      </url>
+      <url>
+        <loc>https://paulbabatuyi.github.io/AI-security-tutorial/vulnerability-tutorials/asi02-tool-misuse/</loc>
+      </url>
+      <url>
+        <loc>https://paulbabatuyi.github.io/AI-security-tutorial/vulnerability-tutorials/asi03-identity-privilege-abuse/</loc>
+      </url>
+      <url>
+        <loc>https://paulbabatuyi.github.io/AI-security-tutorial/vulnerability-tutorials/asi06-memory-context-poisoning/</loc>
+      </url>
+</urlset>
