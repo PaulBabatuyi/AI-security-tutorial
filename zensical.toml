@@ -13,8 +13,8 @@ nav = [
   { "Vulnerability tutorials" = [
     { "Overview" = "vulnerability-tutorials/index.md" },
     { "ASI02 — Tool Misuse and Exploitation" = "vulnerability-tutorials/asi02-tool-misuse/index.md" },
-    { "AIO3 — Planned" = "vulnerability-tutorials/aio3/index.md" },
-    { "AIO6 — Planned" = "vulnerability-tutorials/aio6/index.md" },
+    { "ASI03 — Identity and Privilege Abuse" = "vulnerability-tutorials/asi03-identity-privilege-abuse/index.md" },
+    { "ASI06 — Memory and Context Poisoning" = "vulnerability-tutorials/asi06-memory-context-poisoning/index.md" },
   ] },
   { "Methodology" = "methodology/index.md" },
   { "About" = "about/index.md" },
