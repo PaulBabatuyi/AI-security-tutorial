@@ -16,7 +16,7 @@ See the [tutorial catalogue](vulnerability-tutorials/index.md) for publication s
 
 The material is intended for security engineers, AI application developers, and researchers assessing authorized systems. It emphasizes system behavior and security boundaries—not prompt-jailbreak demonstrations in isolation.
 
-Tutorials may include technical scenarios, code, diagrams, assessment procedures, and defensive requirements where they clarify the subject. This site is a technical publication, not a hands-on lab platform. Practical labs, harnesses, experiments, and research evidence are maintained separately in [ai-red-team-labs](https://github.com/PaulBabatuyi/ai-red-team-labs).
+Tutorials may include technical scenarios, code, diagrams, assessment procedures, and defensive requirements where they clarify the subject. This site is a technical publication, not a hands-on lab platform. Each tutorial must explain its subject using the material and public sources available to readers; private labs, extended harnesses, experiments, and research records are not prerequisites.
 
 ## Publication status
 
