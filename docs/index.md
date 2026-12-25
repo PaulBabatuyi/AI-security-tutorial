@@ -7,8 +7,8 @@ This publication focuses on the security properties of systems that connect lang
 ## Vulnerability tutorials
 
 - **[ASI02 — Tool Misuse and Exploitation](vulnerability-tutorials/asi02-tool-misuse/)** — the first full technical tutorial in this publication.
-- **AIO3** — planned; publication will follow taxonomy verification and research review.
-- **AIO6** — planned; publication will follow taxonomy verification and research review.
+- **ASI03 — Identity and Privilege Abuse** — planned; publication will follow taxonomy verification and research review.
+- **ASI06 — Memory and Context Poisoning** — planned; publication will follow taxonomy verification and research review.
 
 See the [tutorial catalogue](vulnerability-tutorials/index.md) for publication status.
 
