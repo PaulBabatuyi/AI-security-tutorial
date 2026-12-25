@@ -4,16 +4,16 @@ A Zensical-powered publication of technical tutorials on AI-agent security.
 
 **Published tutorial:** ASI02 — Tool Misuse and Exploitation (publication candidate 1.0-rc).
 
-**Planned topics:** AIO3 and AIO6. Their scopes will be verified against the relevant primary taxonomy before publication.
+**Planned topics:** ASI03 and ASI06. Their scopes will be verified against the relevant primary taxonomy before publication.
 
 ## Local development
 
-Requires Python 3 and Zensical.
+Requires Python 3.
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install zensical
+python -m pip install zensical==0.1.8
 zensical serve
 ```
 
@@ -27,7 +27,23 @@ The generated site is written to `site/`.
 
 ## Publishing
 
-The GitHub Actions workflow builds the site and deploys it to GitHub Pages when changes are pushed to `main`. In the repository settings, configure **Settings → Pages → Build and deployment → Source → GitHub Actions**.
+GitHub Actions runs a **build validation only** when changes are pushed to `main` or a pull request targets `main`. It does not deploy the site.
+
+GitHub Pages is configured to publish from the `gh-pages` branch, using the branch root:
+
+1. Build the site from the documentation source checkout with `zensical build --clean`.
+2. Check out or switch to the publication repository's `gh-pages` branch.
+3. Sync the *contents* of the generated `site/` directory into the root of the `gh-pages` checkout. For example, from the publication checkout, replace the source path below with the location of your documentation checkout:
+
+   ```bash
+   rsync -a --delete \
+     --exclude='.git' \
+     --exclude='.nojekyll' \
+     /path/to/AI-security-tutorial-pages/site/ ./
+   touch .nojekyll
+   ```
+
+4. Review the changes, commit them, and push `gh-pages` to origin.
 
 The expected site URL is https://paulbabatuyi.github.io/AI-security-tutorial/.
 
