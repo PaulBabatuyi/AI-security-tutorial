@@ -23,4 +23,4 @@ Prefer primary standards, official product documentation, peer-reviewed or clear
 
 ## Relationship to practical research assets
 
-This site contains tutorials and technical explanations. Test harnesses, labs, exercises, experiments, and working research registers belong in [ai-red-team-labs](https://github.com/PaulBabatuyi/ai-red-team-labs), not as a required part of this publication.
+This site contains tutorials and technical explanations. Extended test harnesses, labs, experiments, and working research registers may be maintained separately, but they must not be required to read, understand, verify, or reproduce a public tutorial. Any example described as runnable, and any reproduction material needed to support a public claim, must be included in this publication or available from a public source. When evidence is internal or not independently reproducible, state that limitation explicitly.
